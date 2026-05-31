@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arch Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <h2>Classic's Gallery</h2>
+    <span>Arch image Gallery</span>
+  </nav>
+
+  <div class="hero-content">
+    <h1>Where Vision Meets Precision</h1>
+    <p>Architecture | Interior Design | Planning | Construction | Renovation | Residential & Commercial Projects.</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search images..." />
+    </div>
+  </div>
+</header>
+
+<section class="filters">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="residential">Residential</button>
+  <button data-filter="commercial">Commercial</button>
+  <button data-filter="construction">Construction</button>
+  <button data-filter="planning">Planning</button>
+</section>
+
+<section class="gallery" id="gallery">
+
+  <div class="gallery-item tall" data-category="residential" data-title="Modern Villa">
+    <img src="images/1.jpg" alt="Modern Villa">
+    <div class="overlay">
+      <span>Residential</span>
+      <h3>Modern Villa</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-category="nature" data-title="Green Landscape">
+    <img src="images/2.jpg" alt="Green Landscape">
+    <div class="overlay">
+      <span>Nature</span>
+      <h3>Green Landscape</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item wide" data-category="construction" data-title="Urban Street">
+    <img src="images/3.jpeg" alt="Urban Street">
+    <div class="overlay">
+      <span>Construction</span>
+      <h3>Urban Street</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-category="planning" data-title="Urban Planning">
+    <img src="images/4.jpeg" alt="Urban Planning">
+    <div class="overlay">
+      <span>Planning</span>
+      <h3>Urban Planning</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item tall" data-category="residential" data-title="Glass Building">
+    <img src="images/5.jpeg" alt="Glass Building">
+    <div class="overlay">
+      <span>Residential</span>
+      <h3>Glass Building</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-category="nature" data-title="Forest View">
+    <img src="images/6.jpeg" alt="Forest View">
+    <div class="overlay">
+      <span>Nature</span>
+      <h3>Forest View</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item wide" data-category="construction" data-title="Night City">
+    <img src="images/7.jpeg" alt="Night City">
+    <div class="overlay">
+      <span>Construction</span>
+      <h3>Night City</h3>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-category="planning" data-title="Urban Planning">
+    <img src="images/8.jpeg" alt="Urban Planning">
+    <div class="overlay">
+      <span>Planning</span>
+      <h3>Urban Planning</h3>
+    </div>
+  </div>
+
+</section>
+
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <button class="prev">&#10094;</button>
+
+  <div class="lightbox-content">
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-info">
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxCategory"></p>
+      <span id="imageCounter"></span>
+    </div>
+  </div>
+
+  <button class="next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
